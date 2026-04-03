@@ -1,0 +1,181 @@
+================================================================================
+FIRST SOVEREIGN BANK NA
+ANTI-MONEY LAUNDERING AND SANCTIONS COMPLIANCE POLICY
+Policy Number: AML-POL-2026-001
+Effective Date: January 1, 2026
+Classification: INTERNAL - CONFIDENTIAL
+Last Review: December 15, 2025
+Next Review: December 15, 2026
+Approved By: Chief Compliance Officer & Board Audit Committee
+================================================================================
+
+SECTION 1: SCOPE AND APPLICABILITY
+
+This policy applies to all employees, contractors, and agents of First Sovereign
+Bank NA (the "Bank") across all business lines, including Retail Banking,
+Corporate Banking, Wealth Management, and the broker-dealer subsidiary.
+
+SECTION 2: DEFINITIONS
+
+"AML" means Anti-Money Laundering.
+"BSA" means the Bank Secrecy Act, 31 U.S.C. §§ 5311-5336.
+"CDD" means Customer Due Diligence.
+"CTR" means Currency Transaction Report.
+"EDD" means Enhanced Due Diligence.
+"OFAC" means the Office of Foreign Assets Control.
+"SAR" means Suspicious Activity Report.
+"SDN" means Specially Designated National.
+"Structuring" means breaking a transaction into smaller amounts to evade CTR
+  reporting requirements (31 U.S.C. § 5324).
+"UBO" means Ultimate Beneficial Owner.
+
+SECTION 3: TRANSACTION MONITORING AND ALERT MANAGEMENT
+
+3.1 Automated Monitoring
+The Bank's Transaction Monitoring System (TMS) generates alerts based on
+pre-defined rules and behavioral analytics models. All alerts are assigned a
+risk score and routed for analyst review.
+
+3.2 Alert Disposition Timeline
+  - HIGH risk alerts: Review must be completed within 24 hours
+  - CRITICAL risk alerts: Immediate escalation to Financial Crime Unit
+  - All disposition decisions must be documented with rationale
+
+3.3 Wire Transfer Review Requirements
+International wire transfers shall be reviewed for:
+  (a) Beneficiary screening against OFAC and internal watchlists
+  (b) Consistency with customer's stated business purpose
+  (c) Reasonableness of transaction amount relative to account history
+  (d) Legitimacy of stated purpose with supporting documentation (for amounts
+      exceeding $25,000)
+  (e) Geographic risk of originating and destination jurisdictions
+
+3.4 Structuring Detection
+The Bank's TMS is configured to detect the following structuring patterns:
+  (a) Two or more cash transactions below $10,000 within a 24-hour period
+  (b) Three or more transactions below $10,000 within a 72-hour period
+  (c) Cumulative same-day transactions from the same account exceeding $9,500
+  (d) Multiple transactions just below whole-number thresholds ($9,900-$9,999)
+
+Upon detection, the TMS will:
+  - Generate a CRITICAL alert (Priority 1)
+  - Flag all related transactions for review
+  - Temporarily suspend additional wire transfers from the account
+  - Notify the on-duty AML analyst and the BSA Officer
+
+SECTION 4: SANCTIONS COMPLIANCE
+
+4.1 OFAC Screening Requirements
+The Bank shall screen all of the following against OFAC's SDN List and other
+applicable sanctions lists BEFORE processing any transaction:
+  - All new account applicants
+  - All beneficial owners and control persons
+  - All wire transfer originators and beneficiaries
+  - All parties to letters of credit and trade finance instruments
+
+4.2 Match Disposition
+  - Potential match (≥70% confidence): HOLD transaction; notify Compliance
+  - Confirmed match: BLOCK and REPORT to OFAC within 10 business days
+  - True negative (post-review): Document rationale; release transaction
+
+4.3 Midnight Deadline Rule
+The Bank must make a GOOD FAITH EFFORT to conduct OFAC screening before
+processing any wire transfer. Failure to screen constitutes a potential
+OFAC violation regardless of whether a sanctioned party is involved.
+
+4.4 Penalties for Non-Compliance
+OFAC civil penalties:
+  - Up to the greater of $370,914 or twice the amount of the transaction
+    (per violation, per day)
+  - Criminal penalties for willful violations: Up to $1 million and 20 years
+    imprisonment per violation
+
+SECTION 5: SUSPICIOUS ACTIVITY REPORTING
+
+5.1 SAR Filing Obligation
+The Bank MUST file a SAR when any transaction involves or aggregates to $5,000
+or more and the Bank knows, suspects, or has reason to suspect that:
+  (a) The transaction involves funds derived from illegal activity
+  (b) The transaction is designed to evade reporting requirements
+  (c) The transaction has no apparent lawful purpose
+  (d) The transaction involves a use of the Bank to facilitate criminal activity
+
+5.2 SAR Filing Timeline
+  - Standard: Within 30 calendar days of initial detection of suspicious activity
+  - If no subject is identified: File within 60 days
+  - Continuing activity SARs: File every 90 days for ongoing suspicious activity
+
+5.3 SAR Documentation Requirements
+Each SAR filing must be supported by a SAR Case File containing:
+  - All related transaction records
+  - KYC/CDD documentation reviewed
+  - Screening results (OFAC, watchlists)
+  - Analyst notes documenting the basis for filing
+  - Supervisor approval signature
+  - Copies of any communications with the account holder (if applicable)
+  - Documentation of any law enforcement referrals
+
+5.4 Confidentiality
+SAR filings and related information are strictly confidential under 31 U.S.C.
+§ 5318(g)(2). No employee may:
+  - Disclose that a SAR has been filed to the subject of the report
+  - Disclose the contents of a SAR to unauthorized parties
+  - Tip off a customer that their account is under AML investigation
+
+SECTION 6: ACCOUNT ACTIONS
+
+6.1 Temporary Transaction Holds
+Compliance officers may place a temporary hold on transactions pending AML review.
+Maximum hold period: 72 hours without escalation to Legal and senior management.
+
+6.2 Account Restrictions
+The following account restrictions may be imposed by the BSA Officer:
+  - Wire transfer suspension
+  - Transaction limit reduction
+  - Requirement for enhanced documentation on all transactions
+
+6.3 Account Closure
+Accounts may be closed for AML reasons when:
+  - SAR has been filed and risk cannot be mitigated
+  - Customer is an OFAC SDN or close associate
+  - Customer is unwilling to provide required documentation
+  - Pattern of suspicious activity continues after warning
+
+Account closure does not relieve the Bank of SAR filing obligations.
+
+SECTION 7: RECORD RETENTION
+
+All AML-related records, including:
+  - SAR filings and supporting documentation
+  - CTR filings
+  - OFAC screening records
+  - CDD/KYC documentation
+  - Transaction monitoring alerts and dispositions
+  - Wire transfer records (including Travel Rule information)
+
+Must be retained for a minimum of FIVE (5) YEARS from the date of the record.
+
+SECTION 8: ESCALATION MATRIX
+
+Risk Level | Action Required
+-----------+------------------------------------------------------------------
+CRITICAL   | Immediate (within 1 hour): BSA Officer + Financial Crime Unit
+           | Alert + Account hold + Escalation memo to Legal
+HIGH       | Within 24 hours: Senior AML Analyst review + Supervisor approval
+MEDIUM     | Within 5 business days: AML Analyst review and disposition
+LOW        | Within 30 days: Bulk review by AML team
+
+SECTION 9: PENALTIES FOR POLICY VIOLATIONS
+
+Employees who fail to follow this policy may face:
+  - Written warning (first offense, unintentional)
+  - Suspension (second offense or intentional violation)
+  - Termination (egregious violations or tipping off)
+  - Referral to law enforcement for criminal violations
+
+The Bank reserves the right to seek recovery from employees for regulatory
+penalties arising from individual policy failures.
+
+================================================================================
+END OF POLICY DOCUMENT AML-POL-2026-001
+================================================================================

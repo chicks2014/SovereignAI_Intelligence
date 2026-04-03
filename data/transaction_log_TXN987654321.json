@@ -1,0 +1,173 @@
+{
+  "metadata": {
+    "institution": "First Sovereign Bank NA",
+    "routing_number": "021000089",
+    "log_generated_at": "2026-03-31T14:20:00Z",
+    "log_version": "2.1",
+    "classification": "CONFIDENTIAL - AML REVIEW"
+  },
+
+  "flagged_transaction": {
+    "transaction_id": "TXN-987654321",
+    "alert_id": "AML-ALERT-2026-03-31-0047",
+    "alert_trigger": "STRUCTURING_PATTERN + OFAC_PROXIMITY + OFFSHORE_DESTINATION",
+    "flagged_at": "2026-03-31T14:18:43Z",
+    "flag_source": "AML Rules Engine v4.2 + Behavioral Analytics",
+
+    "wire_details": {
+      "amount_usd": 50000.00,
+      "currency": "USD",
+      "value_date": "2026-03-31",
+      "transaction_type": "INTERNATIONAL_WIRE_TRANSFER",
+      "swift_message_type": "MT103",
+      "swift_reference": "FSVBUS33XXX2026033100047",
+      "purpose_of_payment": "Consulting Services - Q1 Invoice #CI-2026-0331",
+      "initiated_channel": "CORPORATE_ONLINE_BANKING",
+      "ip_address_origin": "185.220.101.47",
+      "ip_geolocation": "Frankfurt, Germany (VPN Exit Node - TOR Associated)"
+    },
+
+    "sender": {
+      "account_number": "4401-8823-7761-0092",
+      "account_type": "BUSINESS_CHECKING",
+      "account_opened": "2025-11-14",
+      "account_age_days": 137,
+      "legal_name": "Nexus Global Advisory LLC",
+      "dba": "NGA Consulting",
+      "entity_type": "LIMITED_LIABILITY_COMPANY",
+      "state_of_incorporation": "Delaware",
+      "ein": "88-7654321",
+      "registered_address": "1209 Orange Street, Wilmington, DE 19801",
+      "operating_address": "No physical address on file",
+      "beneficial_owners": [
+        {
+          "name": "Viktor Kasparov",
+          "ownership_pct": 51,
+          "nationality": "Russian Federation",
+          "passport_number": "REDACTED",
+          "pep_status": "UNKNOWN - PENDING VERIFICATION",
+          "kyc_last_verified": "2025-11-14"
+        },
+        {
+          "name": "Amara Holdings BVI Ltd",
+          "ownership_pct": 49,
+          "entity_type": "OFFSHORE_SHELL",
+          "jurisdiction": "British Virgin Islands",
+          "ubo_disclosed": false
+        }
+      ],
+      "average_monthly_volume_usd": 12400,
+      "current_month_volume_usd": 97800,
+      "volume_anomaly_pct": 689,
+      "kyc_tier": "STANDARD",
+      "kyc_refresh_due": "2027-11-14",
+      "account_relationship_manager": "Branch Auto-Onboarded (Digital)",
+      "prior_sars_filed": 0,
+      "prior_ctr_filings": 0
+    },
+
+    "beneficiary": {
+      "beneficiary_name": "Meridian Capital Advisors FZE",
+      "beneficiary_account": "AE070331234567890123456",
+      "beneficiary_bank": "Ras Al Khaimah Economic Zone Bank",
+      "beneficiary_bank_swift": "RAKBAEAA",
+      "beneficiary_bank_country": "United Arab Emirates",
+      "beneficiary_address": "RAK Free Trade Zone, Ras Al Khaimah, UAE",
+      "beneficiary_entity_type": "FREE_ZONE_ESTABLISHMENT",
+      "beneficiary_jurisdiction_risk": "HIGH",
+      "prior_transfers_to_beneficiary": 0,
+      "relationship_established": "NONE_ON_FILE"
+    },
+
+    "correspondent_banks": [
+      {
+        "bank_name": "Deutsche Bank AG",
+        "swift": "DEUTDEDB",
+        "role": "INTERMEDIARY",
+        "country": "Germany"
+      },
+      {
+        "bank_name": "Emirates NBD",
+        "swift": "EBILAEAD",
+        "role": "RECEIVING_CORRESPONDENT",
+        "country": "UAE"
+      }
+    ]
+  },
+
+  "structuring_pattern": {
+    "pattern_detected": "LAYERING_BELOW_CTR_THRESHOLD",
+    "analysis_window_hours": 48,
+    "related_transactions": [
+      {
+        "transaction_id": "TXN-987654318",
+        "timestamp": "2026-03-29T09:14:22Z",
+        "amount_usd": 9800.00,
+        "type": "DOMESTIC_WIRE",
+        "destination": "Nexus Global Advisory LLC - Internal Account 4401-8823-7761-0099",
+        "note": "Transfer In - Aggregation"
+      },
+      {
+        "transaction_id": "TXN-987654319",
+        "timestamp": "2026-03-30T11:32:05Z",
+        "amount_usd": 9700.00,
+        "type": "DOMESTIC_WIRE",
+        "destination": "Nexus Global Advisory LLC - Internal Account 4401-8823-7761-0099",
+        "note": "Transfer In - Aggregation"
+      },
+      {
+        "transaction_id": "TXN-987654320",
+        "timestamp": "2026-03-30T16:45:51Z",
+        "amount_usd": 9500.00,
+        "type": "ACH_CREDIT",
+        "destination": "Nexus Global Advisory LLC - Internal Account 4401-8823-7761-0099",
+        "note": "ACH In - Source: Phantom Bridge Holdings LLC"
+      },
+      {
+        "transaction_id": "TXN-987654321",
+        "timestamp": "2026-03-31T14:15:02Z",
+        "amount_usd": 50000.00,
+        "type": "INTERNATIONAL_WIRE",
+        "destination": "Meridian Capital Advisors FZE - UAE",
+        "note": "FLAGGED - Subject of this review"
+      }
+    ],
+    "total_48h_volume_usd": 79000.00,
+    "structuring_score": 0.91,
+    "ctr_threshold_usd": 10000,
+    "all_inbound_below_ctr": true,
+    "structuring_rule_triggered": "BSA_31_CFR_1020_315"
+  },
+
+  "risk_scores": {
+    "composite_risk_score": 0.94,
+    "geographic_risk": 0.88,
+    "behavioral_risk": 0.96,
+    "entity_risk": 0.91,
+    "transaction_risk": 0.93,
+    "network_risk": 0.87,
+    "risk_model_version": "AML-Score-v7.3",
+    "risk_band": "CRITICAL"
+  },
+
+  "aml_rules_triggered": [
+    "RULE-AML-001: International wire > $25,000 to HIGH RISK jurisdiction",
+    "RULE-AML-007: Multiple transactions below CTR threshold within 48h (structuring)",
+    "RULE-AML-012: New account (<180 days) with volume spike >500%",
+    "RULE-AML-019: Beneficiary in FATF Grey List adjacent jurisdiction",
+    "RULE-AML-031: Originating IP associated with anonymizing network (TOR)",
+    "RULE-AML-044: Beneficial owner nationality matches high-risk country list",
+    "RULE-AML-055: Shell company with no physical operating address"
+  ],
+
+  "prior_account_activity_summary": {
+    "period": "2025-11-14 to 2026-03-30",
+    "total_credits_usd": 62450,
+    "total_debits_usd": 58200,
+    "average_transaction_size_usd": 1240,
+    "largest_prior_transaction_usd": 8900,
+    "international_wires_prior": 0,
+    "cash_transactions": 0,
+    "returned_items": 0
+  }
+}

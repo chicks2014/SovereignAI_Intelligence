@@ -1,0 +1,200 @@
+================================================================================
+UNITED STATES SECURITIES AND EXCHANGE COMMISSION
+Washington, D.C. 20549
+
+FORM 8-K / CURRENT REPORT
+Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934
+
+Filed by: First Sovereign Bancorp Inc.
+CIK: 0001234567
+Date of Report: March 15, 2026
+Commission File Number: 001-38291
+
+================================================================================
+
+ITEM 7.01 - REGULATION FD DISCLOSURE
+AML/BSA COMPLIANCE PROGRAM - ANNUAL BOARD CERTIFICATION
+
+================================================================================
+
+SECTION 1: ANTI-MONEY LAUNDERING PROGRAM OVERVIEW
+
+First Sovereign Bank NA ("the Bank"), a wholly-owned subsidiary of First Sovereign
+Bancorp Inc., maintains a comprehensive Anti-Money Laundering (AML) and Bank
+Secrecy Act (BSA) compliance program in accordance with:
+
+  - The Bank Secrecy Act (31 U.S.C. 5311-5336)
+  - USA PATRIOT Act, Title III (2001, as amended)
+  - FINRA Rule 3310 - Anti-Money Laundering Compliance Program
+  - 31 CFR Part 1020 - Rules for Banks
+  - FinCEN Customer Due Diligence Rule (81 FR 29397, May 11, 2016)
+  - OFAC Regulations (31 CFR Parts 500-598)
+
+The Bank's AML Program is built on four pillars:
+  (a) Internal Policies, Procedures, and Controls
+  (b) Designation of a Compliance Officer (BSA Officer)
+  (c) Ongoing Employee Training Program
+  (d) Independent Testing/Audit Function
+
+SECTION 2: CUSTOMER DUE DILIGENCE (CDD) REQUIREMENTS
+
+2.1 Customer Identification Program (CIP)
+Per 31 CFR 1020.220, the Bank collects and verifies the following for all
+business accounts:
+  - Legal name and any DBA names
+  - Principal place of business address
+  - EIN / Tax Identification Number
+  - Beneficial ownership information (any individual owning ≥25% equity interest
+    OR an individual with significant control)
+
+2.2 Enhanced Due Diligence (EDD) Triggers
+The following customer profiles REQUIRE Enhanced Due Diligence:
+  - Customers with beneficial owners in FATF high-risk or monitored jurisdictions
+  - Shell companies or holding companies without disclosed UBOs
+  - Customers in high-risk industries (MSBs, casinos, precious metals, etc.)
+  - Accounts with expected international wire activity >$25,000/month
+  - Non-face-to-face onboarding for accounts exceeding risk thresholds
+  - Political Exposed Persons (PEPs) or their family members / close associates
+
+2.3 Ongoing Monitoring
+The Bank employs automated transaction monitoring systems calibrated to detect:
+  - Structuring: Multiple transactions just below $10,000 CTR threshold
+  - Rapid movement of funds (layering)
+  - Transactions inconsistent with stated business purpose
+  - Unusual geographic patterns or high-risk jurisdiction exposure
+  - Round-dollar amounts indicative of test transactions
+
+SECTION 3: SUSPICIOUS ACTIVITY REPORTING (SAR) OBLIGATIONS
+
+Per 31 CFR 1020.320, the Bank SHALL file a Suspicious Activity Report when it
+knows, suspects, or has reason to suspect that a transaction involves:
+
+  (a) Funds from illegal activity or is intended to evade reporting requirements
+  (b) Designed to evade BSA requirements
+  (c) Lacks a lawful purpose or is not the type of transaction the customer would
+      normally be expected to engage in
+  (d) Involves use of the Bank to facilitate criminal activity
+
+SAR Filing Timeline:
+  - Standard SAR: Within 30 calendar days of initial detection
+  - Immediate Threat SAR: Within 24 hours (law enforcement notification)
+  - No SAR Tipping Off: Bank employees may NOT inform the subject of a SAR filing
+
+SAR Retention: All SAR documentation must be retained for 5 years from filing date.
+
+SECTION 4: CURRENCY TRANSACTION REPORTING (CTR)
+
+Per 31 CFR 1020.311, the Bank SHALL file a Currency Transaction Report for any
+transaction or series of transactions involving currency in excess of $10,000.
+
+Structuring: Per 31 USC 5324, it is UNLAWFUL for any person to:
+  - Break up a transaction to evade CTR reporting
+  - Assist another person in structuring
+  - Structure on behalf of another person
+
+Structuring carries criminal penalties of up to 5 years imprisonment and civil
+forfeiture of structured funds.
+
+SECTION 5: OFAC COMPLIANCE OBLIGATIONS
+
+The Bank maintains a zero-tolerance policy for transactions involving:
+  - Specially Designated Nationals (SDNs) on the OFAC SDN List
+  - Persons or entities in comprehensively sanctioned jurisdictions
+  - Transactions that would violate any U.S. sanctions program
+
+OFAC Screening Requirements:
+  - All new customers must be screened prior to account opening
+  - All wire transfer beneficiaries must be screened prior to release
+  - Potential matches must be held and reported to OFAC within 10 business days
+  - True matches result in asset blocking and mandatory OFAC reporting
+
+The Bank's OFAC screening threshold is set at 70% name-match confidence for
+individual screening and 80% for entity screening. Matches at or above threshold
+require manual review by a Compliance Officer before any transaction is released.
+
+SECTION 6: WIRE TRANSFER COMPLIANCE (TRAVEL RULE)
+
+Per 31 CFR 1010.410 (The Travel Rule), for international wire transfers of $3,000
+or more, the Bank SHALL:
+  - Collect and retain originator information (name, address, account number)
+  - Collect and retain beneficiary information (name, account number, address)
+  - Pass this information to the receiving financial institution
+  - Retain records for 5 years
+
+Enhanced scrutiny applies to wires to/from high-risk jurisdictions including
+jurisdictions identified on the FATF Increased Monitoring List.
+
+SECTION 7: CORPORATE GOVERNANCE AND BOARD OVERSIGHT
+
+The Board of Directors of First Sovereign Bancorp Inc. confirms that:
+  - The AML Program has been reviewed and approved for fiscal year 2026
+  - The BSA Officer position is adequately staffed and empowered
+  - Material compliance failures will be reported to the Board within 30 days
+  - The Bank maintains adequate resources for AML/BSA compliance operations
+
+Signed: Board Audit and Risk Committee
+Date: March 15, 2026
+
+================================================================================
+
+FINRA RULE 3310 - AML COMPLIANCE PROGRAM REQUIREMENTS
+(Incorporated by Reference - Applicable to Broker-Dealer Subsidiary Operations)
+
+3310(a): Each member shall develop and implement a written AML program reasonably
+designed to achieve and monitor the member's compliance with the requirements of
+the Bank Secrecy Act and the implementing regulations promulgated thereunder.
+
+3310(b): Each member's AML program, at a minimum, must:
+  (1) Establish and implement policies and procedures reasonably designed to
+      achieve compliance with the Bank Secrecy Act and the implementing regulations
+  (2) Establish and implement policies, procedures, and internal controls reasonably
+      designed to detect and cause the reporting of transactions required under 31
+      U.S.C. 5318(g) and the implementing regulations
+  (3) Provide for independent testing for compliance to be conducted by member
+      personnel or by a qualified outside party
+  (4) Designate and identify to FINRA an individual or individuals responsible for
+      implementing and monitoring the day-to-day operations and internal controls
+      of the program
+  (5) Provide ongoing training for appropriate personnel
+
+================================================================================
+
+EXHIBIT A: HIGH-RISK JURISDICTION LIST (As of Q1 2026)
+
+FATF BLACK LIST (Call for Action):
+  - Democratic People's Republic of Korea (DPRK)
+  - Iran
+  - Myanmar
+
+FATF GREY LIST (Enhanced Monitoring - Increased Scrutiny Required):
+  - Bulgaria
+  - Burkina Faso
+  - Cameroon
+  - Côte d'Ivoire
+  - Croatia
+  - Democratic Republic of Congo
+  - Haiti
+  - Kenya
+  - Mali
+  - Monaco
+  - Mozambique
+  - Namibia
+  - Nigeria
+  - Philippines
+  - Senegal
+  - South Africa
+  - Tanzania
+  - United Arab Emirates  <-- RELEVANT TO TXN-987654321
+  - Venezuela
+  - Vietnam
+  - Yemen
+
+Transactions to/from FATF Grey List jurisdictions require:
+  - Enhanced screening of all parties
+  - Transaction purpose verification with documentary evidence
+  - Senior compliance officer approval for amounts exceeding $25,000
+  - Mandatory SAR filing consideration
+
+================================================================================
+END OF DOCUMENT
+================================================================================

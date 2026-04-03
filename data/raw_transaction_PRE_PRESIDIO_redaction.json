@@ -1,0 +1,54 @@
+{
+  "_comment": "RAW DATA - PRE-PRESIDIO REDACTION. This is what enters the system BEFORE the PII filtration funnel. Agents NEVER see this version.",
+  "_presidio_status": "UNPROCESSED",
+  "_demo_instruction": "Feed this into Local Presidio first. Show audience the before/after redaction slide (Slide 25).",
+
+  "transaction_id": "TXN-987654321",
+  "submission_timestamp": "2026-03-31T14:15:02Z",
+
+  "originator": {
+    "full_legal_name": "Viktor Kasparov",
+    "company_name": "Nexus Global Advisory LLC",
+    "ssn_ein": "88-7654321",
+    "dob": "1978-04-12",
+    "passport_number": "725819463",
+    "passport_country": "Russian Federation",
+    "email": "viktor.kasparov@nexusglobaladvisory.com",
+    "phone": "+1-302-555-0147",
+    "mobile": "+971-50-234-5678",
+    "account_number": "4401-8823-7761-0092",
+    "routing_number": "021000089",
+    "address_line1": "1209 Orange Street",
+    "address_line2": "Suite 800",
+    "city": "Wilmington",
+    "state": "DE",
+    "zip": "19801",
+    "country": "USA",
+    "ip_address": "185.220.101.47",
+    "device_fingerprint": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36",
+    "session_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.REDACTED"
+  },
+
+  "beneficiary": {
+    "company_name": "Meridian Capital Advisors FZE",
+    "contact_name": "Hassan Al-Rashidi",
+    "contact_email": "h.alrashidi@meridiancapitaluae.com",
+    "iban": "AE070331234567890123456",
+    "swift_bic": "RAKBAEAA",
+    "bank_name": "Ras Al Khaimah Bank",
+    "bank_address": "RAK Free Zone, Ras Al Khaimah, UAE",
+    "beneficiary_address": "RAK Free Trade Zone, Building 7, Office 302, Ras Al Khaimah, UAE",
+    "beneficiary_phone": "+971-7-244-5000"
+  },
+
+  "transaction": {
+    "amount": 50000.00,
+    "currency": "USD",
+    "purpose": "Consulting Services - Q1 Invoice #CI-2026-0331",
+    "special_instructions": "Please credit account immediately. Contact Hassan Al-Rashidi at +971-50-876-5432 if any issues.",
+    "reference_invoice": "CI-2026-0331",
+    "invoice_date": "2026-03-28",
+    "invoice_amount_usd": 50000.00,
+    "invoice_description": "Strategic Management Consulting Services, Q1 2026"
+  }
+}

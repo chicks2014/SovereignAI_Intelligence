@@ -1,0 +1,133 @@
+{
+  "kyc_record": {
+    "record_id": "KYC-2025-NGA-00441",
+    "institution": "First Sovereign Bank NA",
+    "kyc_type": "CORPORATE_CDD",
+    "onboarding_date": "2025-11-14",
+    "last_refresh_date": "2025-11-14",
+    "next_refresh_due": "2027-11-14",
+    "kyc_analyst": "Digital Auto-Onboarding (No Human Review)",
+    "kyc_tier": "STANDARD",
+    "enhanced_due_diligence_performed": false,
+    "status": "ACTIVE",
+    "classification": "CONFIDENTIAL"
+  },
+
+  "entity_details": {
+    "legal_name": "Nexus Global Advisory LLC",
+    "dba_names": ["NGA Consulting", "Nexus Advisory Group"],
+    "entity_type": "LIMITED_LIABILITY_COMPANY",
+    "date_of_formation": "2025-10-22",
+    "state_of_incorporation": "Delaware",
+    "registered_agent": "Registered Agents Inc., 1209 Orange Street, Wilmington, DE 19801",
+    "ein_tax_id": "88-7654321",
+    "naics_code": "541611",
+    "industry_description": "Administrative Management and General Management Consulting Services",
+    "website": "www.nexusglobaladvisory.com (Domain registered 2025-10-18 - 12 days before entity formation)",
+    "phone": "+1-302-555-0147",
+    "email": "admin@nexusglobaladvisory.com",
+    "physical_operating_address": "NOT PROVIDED - Digital onboarding bypass",
+    "mailing_address": "1209 Orange Street, Wilmington, DE 19801 (Registered Agent Address Only)",
+
+    "formation_flags": [
+      "Entity formed 23 days before bank account opening",
+      "Website domain pre-dates entity formation by 12 days",
+      "No physical operating address provided",
+      "Delaware shell structure commonly used for anonymity",
+      "Digital-only onboarding — no in-person verification performed"
+    ]
+  },
+
+  "beneficial_ownership": {
+    "certification_date": "2025-11-14",
+    "certified_by": "Viktor Kasparov (Self-Certified via Digital Portal)",
+    "owners": [
+      {
+        "id": "UBO-001",
+        "full_name": "Viktor Kasparov",
+        "role": "Member / Managing Director",
+        "ownership_percentage": 51.0,
+        "dob": "1978-04-12",
+        "nationality": "Russian Federation",
+        "country_of_residence": "UAE (Self-Reported)",
+        "id_type": "PASSPORT",
+        "id_number": "REDACTED - On File",
+        "id_expiry": "2031-04-11",
+        "id_issuing_country": "Russian Federation",
+        "id_verification_method": "Digital Upload - Automated OCR",
+        "id_verification_confidence": "71%",
+        "pep_screening": {
+          "screening_date": "2025-11-14",
+          "pep_status": "NO_MATCH",
+          "adverse_media": "NO_MATCH",
+          "sanctions": "NO_MATCH",
+          "screening_provider": "AutoScreen Basic v2.1",
+          "note": "Basic screening only - Name variation and transliteration not checked"
+        },
+        "address": "Self-reported: Dubai, UAE - No independent verification"
+      },
+      {
+        "id": "UBO-002",
+        "full_name": "Amara Holdings BVI Ltd",
+        "role": "Silent Member",
+        "ownership_percentage": 49.0,
+        "entity_type": "OFFSHORE_SHELL_COMPANY",
+        "jurisdiction": "British Virgin Islands",
+        "registration_number": "BVI-2024-1187432",
+        "date_of_incorporation": "2024-08-15",
+        "registered_agent": "Offshore Corporate Services Ltd, Road Town, Tortola, BVI",
+        "ultimate_beneficial_owner": "NOT DISCLOSED",
+        "ubo_disclosure_refused": true,
+        "ubo_refusal_reason": "BVI Nominee Structure - Information Unavailable",
+        "kyc_flag": "CRITICAL - UBO not identified for 49% ownership stake"
+      }
+    ],
+
+    "control_persons": [
+      {
+        "name": "Viktor Kasparov",
+        "title": "Managing Director",
+        "signatory_authority": "SOLE_SIGNATORY"
+      }
+    ]
+  },
+
+  "business_profile": {
+    "stated_business_purpose": "International management consulting services to technology and financial services companies",
+    "primary_markets_served": ["UAE", "Russia", "Eastern Europe"],
+    "expected_monthly_transaction_volume_usd": 15000,
+    "expected_max_single_transaction_usd": 10000,
+    "expected_international_wires": false,
+    "expected_wire_destinations": "Domestic only (stated)",
+    "customer_base": "Described as multinational corporations - no specifics provided",
+    "revenue_sources": "Consulting retainer fees",
+    "years_in_operation": "Less than 1 year",
+
+    "business_profile_flags": [
+      "Stated no international wires - contradicted by TXN-987654321",
+      "Max single transaction stated as $10,000 - $50K wire violates profile",
+      "Primary markets include FATF-monitored jurisdictions",
+      "Less than 1 year operating history",
+      "No audited financials provided",
+      "No client references or contracts provided"
+    ]
+  },
+
+  "account_purpose": {
+    "account_type": "BUSINESS_CHECKING",
+    "stated_purpose": "Day-to-day business operations, payroll, domestic vendor payments",
+    "international_activity_expected": false,
+    "cash_activity_expected": false,
+    "initial_deposit_amount": 5000.00,
+    "initial_deposit_source": "Personal funds of Viktor Kasparov (unverified)"
+  },
+
+  "compliance_notes": [
+    "AUTO-ONBOARDED: No human compliance review performed at account opening",
+    "EDD WAIVED: Standard CDD applied despite complex offshore ownership structure",
+    "UBO GAP: 49% ownership by undisclosed BVI entity not escalated at onboarding",
+    "PEP SCREENING: Basic name-only match; transliteration variants not checked",
+    "REFRESH OVERDUE: Should be EDD-triggered given current transaction patterns",
+    "REFERRAL RECOMMENDED: Escalate to Financial Crime team immediately"
+  ]
+}

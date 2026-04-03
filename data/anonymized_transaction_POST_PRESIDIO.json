@@ -1,0 +1,74 @@
+{
+  "_comment": "POST-PRESIDIO ANONYMIZED DATA. This is what agents actually see and reason over. All PII replaced with typed tokens. Mapping table held separately by originating system.",
+  "_presidio_status": "PROCESSED",
+  "_presidio_version": "2.2.354",
+  "_redaction_timestamp": "2026-03-31T14:18:41Z",
+  "_entities_redacted": 18,
+
+  "transaction_id": "TXN-987654321",
+  "submission_timestamp": "2026-03-31T14:15:02Z",
+
+  "originator": {
+    "full_legal_name": "<PERSON_1>",
+    "company_name": "<ORGANIZATION_1>",
+    "ssn_ein": "<US_EIN_1>",
+    "dob": "<DATE_TIME_1>",
+    "passport_number": "<ID_1>",
+    "passport_country": "<LOCATION_1>",
+    "email": "<EMAIL_ADDRESS_1>",
+    "phone": "<PHONE_NUMBER_1>",
+    "mobile": "<PHONE_NUMBER_2>",
+    "account_number": "<US_BANK_NUMBER_1>",
+    "routing_number": "<US_BANK_NUMBER_2>",
+    "address_line1": "<STREET_ADDRESS_1>",
+    "address_line2": "<STREET_ADDRESS_2>",
+    "city": "<LOCATION_2>",
+    "state": "DE",
+    "zip": "<US_ZIP_1>",
+    "country": "USA",
+    "ip_address": "<IP_ADDRESS_1>",
+    "device_fingerprint": "<FINGERPRINT_1>",
+    "session_token": "<TOKEN_1>"
+  },
+
+  "beneficiary": {
+    "company_name": "<ORGANIZATION_2>",
+    "contact_name": "<PERSON_2>",
+    "contact_email": "<EMAIL_ADDRESS_2>",
+    "iban": "<IBAN_1>",
+    "swift_bic": "RAKBAEAA",
+    "bank_name": "<ORGANIZATION_3>",
+    "bank_address": "<LOCATION_3>",
+    "beneficiary_address": "<LOCATION_4>",
+    "beneficiary_phone": "<PHONE_NUMBER_3>"
+  },
+
+  "transaction": {
+    "amount": 50000.00,
+    "currency": "USD",
+    "purpose": "Consulting Services - Q1 Invoice #CI-2026-0331",
+    "special_instructions": "Please credit account immediately. Contact <PERSON_2> at <PHONE_NUMBER_4> if any issues.",
+    "reference_invoice": "CI-2026-0331",
+    "invoice_date": "2026-03-28",
+    "invoice_amount_usd": 50000.00,
+    "invoice_description": "Strategic Management Consulting Services, Q1 2026"
+  },
+
+  "derived_risk_context": {
+    "account_age_days": 137,
+    "account_volume_spike_pct": 689,
+    "prior_international_wires": 0,
+    "transactions_below_ctr_in_48h": 3,
+    "total_inbound_48h_usd": 29000,
+    "destination_fatf_status": "GREY_LIST",
+    "destination_jurisdiction": "UAE",
+    "originating_ip_risk": "HIGH - TOR EXIT NODE",
+    "structuring_score": 0.91,
+    "composite_risk_score": 0.94,
+    "internal_watchlist_hit": true,
+    "ofac_potential_match": true,
+    "ofac_match_confidence": 0.74,
+    "kyc_edd_performed": false,
+    "ubo_fully_identified": false
+  }
+}

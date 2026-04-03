@@ -1,0 +1,40 @@
+# Sovereign Finance AI - Pinned Dependencies
+# Python >= 3.11 required
+#
+# NOTE: vLLM is NOT listed here. It is a server-side dependency that runs
+# as a separate process (e.g., `vllm serve meta-llama/Llama-3.1-70B-Instruct`).
+# Install it independently on the inference host:
+#   pip install vllm>=0.4.3
+
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart>=0.0.9
+
+# Agent orchestration
+langgraph==0.2.55
+
+# Vector store
+qdrant-client==1.12.1
+
+# Embeddings
+sentence-transformers==3.3.1
+
+# PII masking
+presidio-analyzer==2.2.355
+presidio-anonymizer==2.2.355
+
+# Document ingestion
+# Use unstructured[pdf] on Linux/GPU inference hosts that have native libs available.
+# On macOS for local dev, plain unstructured is sufficient (tests mock partition anyway).
+unstructured==0.18.32
+
+# LLM structured output
+instructor==1.7.0
+openai==1.57.2
+
+# Data validation
+pydantic==2.10.3
+
+# Logging
+structlog==24.4.0

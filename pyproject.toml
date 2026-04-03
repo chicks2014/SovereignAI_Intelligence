@@ -1,0 +1,53 @@
+[project]
+name = "sovereign-finance-ai"
+version = "0.1.0"
+description = "Air-gapped multi-agent financial risk analysis pipeline"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    # Web framework
+    "fastapi==0.115.5",
+    "uvicorn[standard]==0.32.1",
+    "python-multipart>=0.0.9",  # required by FastAPI for UploadFile / Form endpoints
+    # Agent orchestration
+    "langgraph==0.2.55",
+    # Vector store
+    "qdrant-client==1.12.1",
+    # Embeddings
+    "sentence-transformers==3.3.1",
+    # PII masking
+    "presidio-analyzer==2.2.355",
+    "presidio-anonymizer==2.2.355",
+    # Document ingestion (use unstructured[pdf] on Linux/GPU hosts with native libs)
+    "unstructured==0.16.10",
+    # LLM structured output
+    "instructor==1.7.0",
+    "openai==1.57.2",
+    # Data validation
+    "pydantic==2.10.3",
+    # Logging
+    "structlog==24.4.0",
+]
+
+# NOTE: vLLM is NOT a project dependency. It runs as a separate inference
+# server process on the host. Install it independently:
+#   pip install vllm>=0.4.3
+
+[project.optional-dependencies]
+test = [
+    "hypothesis==6.122.3",
+    "pytest==8.3.4",
+    "pytest-asyncio==0.24.0",
+    "httpx==0.28.1",
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

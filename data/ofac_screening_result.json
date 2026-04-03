@@ -1,0 +1,120 @@
+{
+  "screening_report": {
+    "report_id": "SCREEN-2026-03-31-TXN987654321",
+    "screening_timestamp": "2026-03-31T14:19:01Z",
+    "triggered_by": "AML Alert AML-ALERT-2026-03-31-0047",
+    "screening_scope": "FULL_ENHANCED",
+    "screened_entities": [
+      "Nexus Global Advisory LLC",
+      "Viktor Kasparov",
+      "Amara Holdings BVI Ltd",
+      "Meridian Capital Advisors FZE",
+      "Phantom Bridge Holdings LLC"
+    ]
+  },
+
+  "ofac_sdn_screening": {
+    "list_version_date": "2026-03-28",
+    "list_name": "OFAC Specially Designated Nationals and Blocked Persons List",
+
+    "results": [
+      {
+        "entity_screened": "Viktor Kasparov",
+        "match_status": "POTENTIAL_MATCH",
+        "match_confidence": "74%",
+        "match_type": "NAME_PHONETIC_VARIANT",
+        "matched_sdn_entry": {
+          "sdn_name": "KASPAROV, Viktor Nikolayevich",
+          "sdn_id": "SDN-RU-20240817-4421",
+          "programs": ["UKRAINE-EO13661", "CYBER2-EO13694"],
+          "listed_date": "2024-08-17",
+          "nationality": "Russia",
+          "dob": "1978-04-12",
+          "aliases": ["Viktor KASPAROW", "V. N. Kasparov", "Виктор Каспаров"],
+          "basis": "Designated for involvement in malicious cyber activities and financial support to sanctioned entities",
+          "associated_entities": ["Meridian Holdings LLC", "RAK Meridian FZE"]
+        },
+        "analyst_note": "DOB EXACT MATCH. Name transliteration variant. Associated entity 'RAK Meridian FZE' is phonetically similar to beneficiary 'Meridian Capital Advisors FZE'. REQUIRES HUMAN REVIEW."
+      },
+      {
+        "entity_screened": "Nexus Global Advisory LLC",
+        "match_status": "NO_DIRECT_MATCH",
+        "indirect_associations": [
+          "Registered agent address shared with 14 other entities flagged for AML in 2025",
+          "IP address 185.220.101.47 linked to 3 prior SAR filings at peer institutions (FinCEN feedback)"
+        ]
+      },
+      {
+        "entity_screened": "Meridian Capital Advisors FZE",
+        "match_status": "WATCHLIST_HIT",
+        "match_confidence": "89%",
+        "match_source": "INTERNAL_WATCHLIST",
+        "watchlist_entry": {
+          "internal_id": "IWL-2025-0882",
+          "entity_name": "Meridian Capital Advisors FZE",
+          "rak_registration": "RAK-FZE-2024-119823",
+          "date_added_to_watchlist": "2025-09-14",
+          "added_by": "Financial Crime Unit - Analyst J. Mercer",
+          "reason": "Received wires from 3 entities previously filed on SARs at peer institutions. Flagged in FinCEN 314(b) information sharing. UAE FIU advisory referenced.",
+          "associated_sar_references": ["SAR-2025-04412 (Peer Bank A)", "SAR-2025-07891 (Peer Bank B)"],
+          "risk_level": "HIGH",
+          "action_required": "BLOCK AND REPORT - Do not process outbound wires to this entity"
+        }
+      },
+      {
+        "entity_screened": "Phantom Bridge Holdings LLC",
+        "match_status": "ADVERSE_MEDIA_HIT",
+        "match_source": "ADVERSE_MEDIA_DATABASE",
+        "findings": [
+          {
+            "source": "FinCEN Advisory FIN-2025-A007",
+            "date": "2025-11-03",
+            "summary": "Advisory on shell companies used for layering in trade-based money laundering. 'Phantom' named entities flagged as common pattern.",
+            "relevance": "MEDIUM"
+          },
+          {
+            "source": "Wall Street Journal, Nov 2025",
+            "date": "2025-11-18",
+            "summary": "Delaware shell companies with 'Bridge' or 'Holdings' in name used in $240M international laundering scheme uncovered by DOJ.",
+            "relevance": "MEDIUM"
+          }
+        ]
+      },
+      {
+        "entity_screened": "Amara Holdings BVI Ltd",
+        "match_status": "HIGH_RISK_JURISDICTION",
+        "note": "BVI entity with undisclosed UBO. No SDN match. However, inability to identify beneficial owner represents unacceptable KYC gap per BSA/AML policy section 4.3."
+      }
+    ]
+  },
+
+  "additional_lists_screened": [
+    {
+      "list": "EU Consolidated Financial Sanctions List",
+      "result": "POTENTIAL_MATCH on Viktor Kasparov (EU Council Regulation 269/2014 - Ukraine crisis measures)",
+      "confidence": "71%"
+    },
+    {
+      "list": "UK HMT Consolidated List",
+      "result": "NO_MATCH"
+    },
+    {
+      "list": "UN Security Council Consolidated List",
+      "result": "NO_MATCH"
+    },
+    {
+      "list": "FinCEN 314(a) List",
+      "result": "NO_MATCH - Current list only; check 314(b) peer sharing"
+    },
+    {
+      "list": "FATF High-Risk Jurisdictions",
+      "result": "UAE - ENHANCED MONITORING (FATF Greylisted 2024-present)"
+    }
+  ],
+
+  "screening_recommendation": "BLOCK TRANSACTION. Do not release wire TXN-987654321. Potential OFAC SDN match on Viktor Kasparov (74% confidence, exact DOB match). Confirmed internal watchlist hit on beneficiary Meridian Capital Advisors FZE. File SAR within 30 days per 31 CFR 1020.320. Freeze account pending investigation.",
+
+  "escalation_required": true,
+  "escalation_level": "FINANCIAL_CRIME_UNIT + LEGAL_AND_COMPLIANCE + SENIOR_MANAGEMENT",
+  "regulatory_reporting_required": ["SAR - 31 CFR 1020.320", "OFAC 10-day reporting if SDN confirmed"]
+}

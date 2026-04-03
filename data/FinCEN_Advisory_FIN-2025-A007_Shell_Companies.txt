@@ -1,0 +1,126 @@
+================================================================================
+Financial Crimes Enforcement Network (FinCEN)
+United States Department of the Treasury
+
+ADVISORY
+FIN-2025-A007
+
+SUBJECT: Advisory on Shell Company Networks Used for International
+         Money Laundering Through the U.S. Financial System
+
+DATE: November 3, 2025
+
+TO: Financial Institutions Subject to the Bank Secrecy Act
+
+================================================================================
+
+I. PURPOSE
+
+FinCEN is issuing this advisory to alert financial institutions to a pattern of
+suspicious activity involving shell company networks that use U.S. bank accounts
+as layering points for international money laundering. This advisory identifies
+specific red flags associated with these schemes and provides guidance on
+reporting obligations.
+
+II. BACKGROUND
+
+FinCEN, in consultation with U.S. law enforcement, has identified a systematic
+pattern in which criminal networks establish Limited Liability Companies (LLCs) in
+low-disclosure U.S. states (particularly Delaware, Wyoming, and Nevada) to open
+bank accounts and facilitate the layering phase of money laundering operations.
+
+Funds generated from illicit activity abroad (including cybercrime, sanctions
+evasion, and narcotics trafficking) are moved through these U.S.-based shell
+entities before being remitted to offshore jurisdictions.
+
+III. TYPOLOGY: U.S. SHELL-TO-OFFSHORE LAYERING
+
+The pattern typically involves three stages:
+
+STAGE 1 - PLACEMENT:
+Funds from illicit sources are introduced into the U.S. financial system through
+multiple small deposits or wire transfers from intermediary entities. Individual
+transactions are typically kept below $10,000 to avoid CTR reporting obligations.
+Common intermediary entity names include terms such as "Bridge," "Holdings,"
+"Global," "Phantom," "Meridian," or "Capital Partners."
+
+STAGE 2 - LAYERING:
+Once aggregated in the U.S. account, funds are rapidly consolidated and prepared
+for outbound transfer. This phase often involves transactions between related
+shell entities at the same or different institutions. The aggregated amount is then
+transferred in a single wire to an offshore financial center.
+
+STAGE 3 - INTEGRATION:
+Final destination accounts are typically located in:
+  - Free Trade Zone (FTZ) banks in the United Arab Emirates
+  - Offshore financial centers in the British Virgin Islands, Cayman Islands
+  - Shell companies in Cyprus, Malta, or other low-disclosure jurisdictions
+  - Crypto-asset exchanges in non-compliant jurisdictions
+
+IV. RED FLAGS
+
+Financial institutions should consider filing Suspicious Activity Reports (SARs)
+when they detect the following combinations of red flags:
+
+ENTITY RED FLAGS:
+  □ LLC formed in a high-anonymity state (Delaware, Wyoming, Nevada) with no
+    physical operating presence
+  □ Beneficial ownership includes offshore holding companies with undisclosed UBOs
+  □ Account opened via digital channel with minimal human review
+  □ Beneficial owner's nationality is a FATF-monitored or sanctions-adjacent
+    country (Russia, Iran, China, North Korea)
+  □ Entity formed less than 6 months before account opening
+  □ No audited financials, business plan, or verifiable revenue sources
+
+TRANSACTION RED FLAGS:
+  □ Multiple inbound transactions from the same counterparty, each below $10,000,
+    within a 48-72 hour window (structuring indicator)
+  □ Funds consolidated within the account then immediately transferred outbound
+  □ Single large outbound international wire following pattern of small inbound
+    transfers
+  □ Wire destination is a UAE Free Trade Zone entity (RAK, JAFZA, DAFZA)
+  □ Transaction purpose described vaguely as "consulting services" or "advisory
+    fees" without supporting documentation
+  □ Originating IP address associated with VPN, TOR, or anonymizing networks
+  □ Transaction volume dramatically exceeds stated business profile
+
+V. LEGAL OBLIGATIONS
+
+Financial institutions that identify the red flags described in this advisory should:
+
+1. NOT PROCESS the suspicious transaction pending AML review
+2. CONDUCT ENHANCED DUE DILIGENCE on the account and all related parties
+3. SCREEN all parties against OFAC SDN list and other applicable lists
+4. FILE A SAR within 30 days if suspicious activity is confirmed (31 CFR 1020.320)
+5. CONTACT LAW ENFORCEMENT if there is evidence of imminent criminal activity
+6. PRESERVE ALL RECORDS related to the suspicious activity for 5 years
+
+Financial institutions are reminded that:
+  - Tipping off the subject of a SAR investigation is a federal crime
+  - Failure to file a required SAR may result in civil money penalties
+  - Willful failure to implement AML controls may result in criminal prosecution
+    of the institution and responsible individuals
+
+VI. SAR FILING GUIDANCE
+
+When filing SARs related to this typology, financial institutions should:
+  - Check Box 35(z) "Other" and specify "Shell Company Layering - UAE Wire"
+  - Include all related transactions in the activity description
+  - Reference this advisory as FIN-2025-A007
+  - Provide complete beneficial ownership information
+  - Include all IP addresses associated with suspicious activity
+
+VII. REQUESTS FOR INFORMATION
+
+Financial institutions seeking additional guidance on 314(b) voluntary information
+sharing with peer institutions regarding specific entities should contact:
+FinCEN's Financial Institution Hotline: 1-800-767-2825
+
+================================================================================
+This advisory is provided pursuant to 31 U.S.C. 5318(g)(4) and does not
+constitute legal advice. Financial institutions should consult with legal counsel
+regarding their specific compliance obligations.
+
+Andrea Gacki, Director
+Financial Crimes Enforcement Network
+================================================================================

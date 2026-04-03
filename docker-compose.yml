@@ -1,0 +1,85 @@
+services:
+
+  # ── Vector store ──────────────────────────────────────────────────────────
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "127.0.0.1:6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    # Qdrant uses a distroless image (no shell/curl/wget) so we skip the
+    # healthcheck and use service_started. The API service retries on connect.
+    restart: unless-stopped
+
+  # ── LLM stub (OpenAI-compatible, no GPU required) ─────────────────────────
+  vllm-stub:
+    build:
+      context: ./vllm_stub
+    ports:
+      - "127.0.0.1:8000:8000"
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+    restart: unless-stopped
+
+  # ── FastAPI application ───────────────────────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:8001:8001"
+    environment:
+      - QDRANT_HOST=qdrant
+      - QDRANT_PORT=6333
+      - LLM_BASE_URL=http://vllm-stub:8000/v1
+    volumes:
+      - ./src:/app/src
+      - ./logs:/app/logs
+    command: ["uvicorn", "src.api.app:app", "--host", "0.0.0.0", "--port", "8001", "--reload"]
+    depends_on:
+      - qdrant
+      - vllm-stub
+    restart: unless-stopped
+
+  # ── Data ingestion (run with: docker-compose --profile tools run --rm ingest)
+  ingest:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      - QDRANT_HOST=qdrant
+      - QDRANT_PORT=6333
+    volumes:
+      - ./data:/app/data
+      - ./scripts:/app/scripts
+      - ./src:/app/src
+    command: ["python", "scripts/ingest.py"]
+    depends_on:
+      - qdrant
+    profiles:
+      - tools
+
+  # ── Test runner (run with: docker-compose --profile test run --rm tests) ──
+  tests:
+    build:
+      context: .
+      dockerfile: Dockerfile.test
+    environment:
+      - QDRANT_HOST=qdrant
+      - QDRANT_PORT=6333
+      - LLM_BASE_URL=http://vllm-stub:8000/v1
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
+    depends_on:
+      - qdrant
+      - vllm-stub
+    profiles:
+      - test
+
+volumes:
+  qdrant_data:
